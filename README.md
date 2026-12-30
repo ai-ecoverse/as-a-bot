@@ -1,5 +1,7 @@
 # GitHub App Token Broker for ai-aligned-gh
 
+![A tin robot in a bowler hat and a false moustache, with a name badge pinned to its chest](https://raw.githubusercontent.com/ai-ecoverse/as-a-bot/main/docs/hero.webp)
+
 [![91% Vibe_Coded](https://img.shields.io/badge/91%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/ai-ecoverse/vibe-coded-badge-action)
 
 A minimal Cloudflare Worker that provides user-to-server GitHub tokens via device flow for `ai-aligned-gh`. 
